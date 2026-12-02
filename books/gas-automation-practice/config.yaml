@@ -1,0 +1,21 @@
+title: "GAS業務自動化の実践記録"
+summary: "Google Apps Scriptでスプレッドシート業務を自動化する実践技術書。日次記録の入力シートから月次・曜日別・年間の集計、グラフ生成、CSV出力、定期実行までを、実際に動作する完成コードとともに解説します。集計ロジックを「純粋関数」に分離する設計が軸です。"
+topics:
+  - gas
+  - googleappsscript
+  - spreadsheet
+  - automation
+  - javascript
+published: false
+price: 1000 # 有料Book想定価格（200〜5,000円の範囲）。公開時にZenn上で最終確認すること
+chapters:
+  - intro
+  - setup-and-first-script
+  - reading-sheet-data
+  - normalizing-dates-and-numbers
+  - monthly-aggregation
+  - grouping-patterns-weekday
+  - yearly-and-category-summary
+  - output-sheets-and-charts
+  - csv-export-and-triggers
+  - testing-and-hardening
