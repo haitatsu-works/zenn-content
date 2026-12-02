@@ -6,7 +6,7 @@ topics:
   - spreadsheet
   - automation
   - javascript
-published: false
+published: true
 price: 1000 # 有料Book想定価格（200〜5,000円の範囲）。公開時にZenn上で最終確認すること
 chapters:
   - intro
